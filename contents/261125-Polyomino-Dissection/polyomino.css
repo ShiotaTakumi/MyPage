@@ -1,0 +1,31 @@
+/* ポリオミノの裁合せ（polyomino.js）の見た目。幅 904・高さ 534 の枠に収める（スライドの中身の枠と同じ大きさ） */
+.pd { position: relative; width: 904px; height: 534px; font-family: Arial, "IPAPGothic", "Hiragino Sans", "Yu Gothic", Meiryo, sans-serif;
+  color: #000; user-select: none; -webkit-user-select: none }
+.pd-svg { display: block; width: 904px; height: 462px; touch-action: none }
+.pd-label { font: italic 30px "KaTeX_Math", "Times New Roman", serif; fill: #000 }
+.pd-count { font-size: 20px; fill: #555 }
+.pd-board { fill: #fff; stroke: #BFBFBF; stroke-width: 1.5; cursor: pointer }
+.pd-grid { fill: none; stroke: #E3E3E3; stroke-width: 1; pointer-events: none }
+.pd-cell { fill: #A6DCCB; pointer-events: none }
+.pd-in { fill: none; stroke: #231815; stroke-width: 1; stroke-opacity: .35; pointer-events: none }
+.pd-out { fill: none; stroke: #231815; stroke-width: 3; stroke-linecap: square; pointer-events: none; vector-effect: non-scaling-stroke }
+/* 切り分けたあとの、もとの形（ピースの通り道の目印に、薄く残す） */
+.pd-ghost { fill: #F2F2F2; pointer-events: none }
+.pd-ghost-in { fill: none; stroke: #231815; stroke-width: 1; stroke-opacity: .15; pointer-events: none }
+.pd-ghost-out { fill: none; stroke: #231815; stroke-width: 2; stroke-opacity: .45; stroke-dasharray: 6 4; pointer-events: none }
+.pd-piece { pointer-events: none }
+.pd-pin { fill: none; stroke: #fff; stroke-width: 1; stroke-opacity: .7; vector-effect: non-scaling-stroke }
+
+.pd-bar { position: absolute; left: 0; right: 0; bottom: 0; height: 72px; display: flex; align-items: center; gap: 10px; padding: 0 12px;
+  box-sizing: border-box; border-top: 1.5px solid #D9D9D9; font-size: 18px }
+.pd-bar > * { flex: none; white-space: nowrap }
+.pd-bar button, .pd-bar select { font: inherit; font-size: 18px; height: 42px; padding: 0 12px; border-radius: 10px; cursor: pointer }
+.pd-bar button { border: 2px solid #1C1C82; background: #fff; color: #1C1C82; font-weight: 700 }
+.pd-bar .pd-solve, .pd-bar .pd-move { background: #1C1C82; color: #fff }
+.pd-bar .pd-move { width: 88px; padding: 0 }   /* 「動かす」と「もどす」で、幅を変えない */
+.pd-bar button:disabled { opacity: .35; cursor: default }
+.pd-bar select { border: 1.5px solid #999; background: #fff; padding: 0 6px }
+.pd-bar .pd-mem { width: 150px }   /* メモリが増えても、幅を変えない（一覧を開くと全部の字が見える） */
+.pd-bar .pd-gap { flex: 1 }
+/* 結果（最小ピース数）や、計算できないときの知らせ。上の真ん中 */
+.pd-msg { position: absolute; left: 0; right: 0; top: 4px; text-align: center; font-size: 32px; font-weight: 700; color: #1C1C82; line-height: 1.2; pointer-events: none }

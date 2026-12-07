@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ポリオミノの裁合せ</title>
+<link rel="stylesheet" href="polyomino.css">
+<style>
+  /* このページだけで開くとき：904 × 534 の枠を、窓の大きさに合わせて拡大・縮小して真ん中に置く */
+  html, body { margin: 0; height: 100%; background: #fff; overflow: hidden }
+  #app { position: absolute; left: 50%; top: 50%; transform-origin: 0 0 }
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script src="polyomino.js"></script>
+<script>
+  PolyDissect.mount(document.getElementById("app"));
+  function fit() {
+    const k = Math.min(innerWidth / 904, innerHeight / 534) * 0.96;
+    document.getElementById("app").style.transform = "scale(" + k + ") translate(-452px, -267px)";
+  }
+  addEventListener("resize", fit);
+  fit();
+</script>
+</body>
+</html>
