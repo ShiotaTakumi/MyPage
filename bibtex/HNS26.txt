@@ -1,0 +1,7 @@
+@inproceedings{HNS26,
+  author        = {Yuya Higashikawa and Sora Namura and Takumi Shiota},
+  title         = {An {XP} Algorithm for {E}uclidean Minimum-Weight Plane {L}aman Graphs},
+  booktitle     = {Proceedings of the 38th Canadian Conference on Computational Geometry (CCCG 2026)},
+  pages         = {271--277},
+  year          = {2026}
+}

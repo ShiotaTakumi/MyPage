@@ -1,0 +1,7 @@
+@inproceedings{KOS26,
+  author        = {Akitoshi Kawamura and Hirotaka Ono and Takumi Shiota},
+  title         = {On the Backlog of the Greedy Strategy for Bamboo Garden Trimming},
+  booktitle     = {Proceedings of the 28th Japan Conference on Discrete and Computational Geometry, Graphs, and Games (JCDCGGG 2026)},
+  pages         = {152--153},
+  year          = {2026}
+}

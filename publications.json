@@ -1,0 +1,779 @@
+{
+  "journal": [
+    {
+      "authors": ["Takumi Shiota", "Tonan Kamata", "Ryuhei Uehara"],
+      "title": "Overlapping of Lattice Unfolding for Cuboids",
+      "journal": "IEICE Transactions on Foundations of Computer Science, Mathematical Foundations of Computer Science and Its Application",
+      "vol": "E108.D",
+      "no": "3",
+      "pages": "252-259",
+      "date": "March, 2025",
+      "links": {
+        "Paper": "https://doi.org/10.1587/transinf.2024FCP0011",
+        "BibTeX": "bibtex/SKU25.txt"
+      }
+    },
+    {
+      "authors": ["Takumi Shiota", "Toshiki Saitoh"],
+      "title": "Overlapping edge unfoldings for convex regular-faced polyhedra",
+      "journal": "Theoretical Computer Science",
+      "vol": "1002: 114593",
+      "date": "June, 2024",
+      "links": {
+        "Paper": "https://doi.org/10.1016/j.tcs.2024.114593",
+        "BibTeX": "bibtex/SS24.txt"
+      }
+    }
+  ],
+  "conference_refereed": [
+    {
+      "authors": ["Tonan Kamata", "Jason S. Ku", "Takumi Shiota", "Ryuhei Uehara"],
+      "presenter": "Takumi Shiota",
+      "title": "A Complete Classification of Overlap in Edge Unfoldings of Regular Prisms with Arbitrary Height",
+      "conference": "The 21st International Conference and Workshops on Algorithms and Computation (WALCOM 2027)",
+      "date": "March 24-26, 2027",
+      "place": "Taipei (Taiwan), to appear",
+      "links": {
+        "BibTeX": "bibtex/KKSU27.txt",
+        "Appendix": "contents/260921-Prism-Overlap/index.html"
+      }
+    },
+    {
+      "authors": ["Yuya Higashikawa", "Kosei Iida", "Takumi Shiota"],
+      "presenter": "Kosei Iida",
+      "title": "A Reverse Search Algorithm for Computing Minimum-Weight Plane Laman Graphs",
+      "conference": "The 38th Canadian Conference on Computational Geometry (CCCG 2026)",
+      "pages": "278-284",
+      "date": "August 12-14, 2026",
+      "place": "Orillia (Canada)",
+      "links": {
+        "Proceedings": "https://drive.google.com/file/d/1M9pgpm5fKLCY0QVYJPiVnQM--ReVsrVV/view",
+        "BibTeX": "bibtex/HIS26.txt"
+      }
+    },
+    {
+      "authors": ["Yuya Higashikawa", "Sora Namura", "Takumi Shiota"],
+      "presenter": "Sora Namura",
+      "title": "An XP Algorithm for Euclidean Minimum-Weight Plane Laman Graphs",
+      "conference": "The 38th Canadian Conference on Computational Geometry (CCCG 2026)",
+      "pages": "271-277",
+      "date": "August 12-14, 2026",
+      "place": "Orillia (Canada)",
+      "links": {
+        "Proceedings": "https://drive.google.com/file/d/1M9pgpm5fKLCY0QVYJPiVnQM--ReVsrVV/view",
+        "BibTeX": "bibtex/HNS26.txt"
+      }
+    },
+    {
+      "authors": ["Takumi Shiota", "Yudai Enomoto", "Masashi Gorobe", "Takashi Horiyama", "Tonan Kamata", "Toshiki Saitoh", "Ryuhei Uehara"],
+      "presenter": "Takumi Shiota",
+      "title": "The Number of Non-overlapping Unfoldings in Convex Polyhedra",
+      "conference": "The 37th Canadian Conference on Computational Geometry (CCCG 2025)",
+      "pages": "133-139",
+      "date": "August 11-15, 2025",
+      "place": "Toronto (Canada)",
+      "links": {
+        "Paper": "https://cccg-wads-2025.eecs.yorku.ca/cccg-papers/4B1.pdf",
+        "Slide(pptx)": "download/250814-CCCG-2025-Slide.pptx",
+        "Slide(pdf)": "download/250814-CCCG-2025-Slide.pdf",
+        "BibTeX": "bibtex/SEG+25.txt",
+        "Open Problem": "download/250814-CCCG-2025-Open-Problem.pptx",
+        "Appendix": "contents/250813-CCCG-2025.html"
+      }
+    },
+    {
+      "authors": ["Tonan Kamata", "Takumi Shiota", "Ryuhei Uehara"],
+      "presenter": "Tonan Kamata",
+      "title": "A Characterization of the Overlap-free Polyhedra",
+      "conference": "The 8th International Meeting on Origami in Science, Mathematics and Education (8OSME)",
+      "date": "July 16-18, 2024",
+      "place": "Melbourne (Australia)",
+      "links": {
+        "Abstract": "http://www.impactengineering.org/8OSME/data/upload/image/20240714/1720968642217065.pdf",
+        "Paper": "download/240716-8OSME-Paper.pdf",
+        "Slide": "download/240716-8OSME-Slide.pdf",
+        "BibTeX": "bibtex/KSU25.txt"
+      }
+    },
+    {
+      "authors": ["Takumi Shiota", "Tonan Kamata", "Ryuhei Uehara"],
+      "presenter": "Takumi Shiota",
+      "title": "Overlapping of Lattice Unfolding for Cuboids",
+      "conference": "The 35th Canadian Conference on Computational Geometry (CCCG 2023)",
+      "pages": "27-33",
+      "date": "August 3-5, 2023",
+      "place": "Montréal (Canada)",
+      "links": {
+        "Proceedings": "https://wadscccg2023.encs.concordia.ca/assets/pdf/CCCG_2023_proc.pdf",
+        "Slide": "download/230802-CCCG-2023-Slide.pdf",
+        "BibTeX": "bibtex/SKU23.txt"
+      }
+    },
+    {
+      "authors": ["Takumi Shiota", "Toshiki Saitoh"],
+      "presenter": "Takumi Shiota",
+      "title": "Overlapping Edge Unfoldings for Archimedean Solids and (Anti)prisms",
+      "conference": "The 17th International Conference and Workshop on Algorithms and Computation (WALCOM 2023)",
+      "booktitle": "Lecture Notes in Computer Science",
+      "vol": "13973",
+      "pages": "36-48",
+      "date": "March 22-24, 2023",
+      "place": "Hsinchu (Taiwan) and online",
+      "links": {
+        "Paper": "https://doi.org/10.1007/978-3-031-27051-2_4",
+        "Slide": "download/230322-WALCOM-2023.pdf",
+        "BibTeX": "bibtex/SS23.txt"
+      }
+    }
+  ],
+  "conference_screened": [
+    {
+      "authors": ["Takashi Horiyama", "Tonan Kamata", "Toshiki Saitoh", "Takumi Shiota", "Kensuke Suzuki", "Ryuhei Uehara"],
+      "presenter": "Kensuke Suzuki",
+      "title": "Computational Search for Polyomino Dissections",
+      "conference": "The 28th Japan Conference on Discrete and Computational Geometry, Graphs, and Games (JCDCGGG 2026)",
+      "pages": "184-185",
+      "date": "September 7-10, 2026",
+      "place": "Tokyo (Japan)",
+      "links": {
+        "BibTeX": "bibtex/HKS+26.txt"
+      }
+    },
+    {
+      "authors": ["Akitoshi Kawamura", "Hirotaka Ono", "Takumi Shiota"],
+      "presenter": "Takumi Shiota",
+      "title": "On the Backlog of the Greedy Strategy for Bamboo Garden Trimming",
+      "conference": "The 28th Japan Conference on Discrete and Computational Geometry, Graphs, and Games (JCDCGGG 2026)",
+      "pages": "152-153",
+      "date": "September 7-10, 2026",
+      "place": "Tokyo (Japan)",
+      "links": {
+        "Slide": "download/260909-JCDCGGG-2026-Slide.pdf",
+        "BibTeX": "bibtex/KOS26.txt",
+        "Appendix": "contents/260909-Bamboo-JCDCGGG2026.html"
+      }
+    },
+    {
+      "authors": ["Yuta Nomi", "Takumi Shiota", "Tonan Kamata", "Ryuhei Uehara"],
+      "presenter": "Tonan Kamata",
+      "title": "Dissections of a Net of a Regular Octahedron into Nets of Regular Octahedra",
+      "conference": "The 26th Japan Conference on Discrete and Computational Geometry, Graphs, and Games (JCDCGGG 2024)",
+      "pages": "39-40",
+      "date": "September 16-18, 2024",
+      "place": "Tokyo (Japan)",
+      "links": {
+        "Proceedings": "https://drive.google.com/file/d/1scCXdXG1uVfir49eEw5OVvfdXoCbUONX/view",
+        "Slide": "download/240916-JCDCGGG-2024-Slide.pdf",
+        "BibTeX": "bibtex/NSKU24.txt"
+      }
+    },
+    {
+      "authors": ["Keita Maeda", "Yuta Fujioka", "Takumi Iwasaki", "Takumi Shiota", "Toshiki Saitoh"],
+      "presenter": "Keita Maeda",
+      "title": "Divide-and-conquer Algorithms for Counting Paths using Zero-suppressed Binary Decision Diagrams",
+      "conference": "The 24th Korea-Japan Joint Workshop on Algorithms and Computation (WAAC 2024)",
+      "date": "August 2-3, 2024",
+      "place": "Seoul (Koria)",
+      "links": {
+        "Paper": "download/240802-WAAC-2024-Paper.pdf",
+        "Slide": "download/240802-WAAC-2024-Slide.pdf",
+        "BibTeX": "bibtex/MFI+24.txt"
+      }
+    },
+    {
+      "authors": ["Takumi Shiota", "Yudai Enomoto", "Takashi Horiyama", "Toshiki Saitoh"],
+      "presenter": "Takumi Shiota",
+      "title": "The Number of Non-overlapping Edge Unfoldings in Convex Regular-faced Polyhedra",
+      "conference": "The 40th European Workshop on Computational Geometry (EuroCG 2024)",
+      "pages": "24:1-8",
+      "date": "March 13-15, 2024",
+      "place": "Ioannina (Greece)",
+      "links": {
+        "Proceedings": "https://eurocg2024.math.uoi.gr/data/uploads/EuroCG2024-booklet.pdf",
+        "Slide": "download/240315-EuroCG-2024-Slide.pdf",
+        "BibTeX": "bibtex/SEHS24.txt",
+        "Appendix": "contents/240313-EuroCG-2024.html"
+      }
+    },
+    {
+      "authors": ["Takashi Horiyama", "Tonan Kamata", "Hironori Kiya", "Hirotaka Ono", "Takumi Shiota", "Ryuhei Uehara", "Yushi Uno"],
+      "presenter": "Hironori Kiya",
+      "title": "Critical Sets of n-omino Sudoku",
+      "conference": "The 25th Indonesia-Japan Conference on Discrete and Computational Geometry, Graphs, and Games (IJCDCGGG 2023)",
+      "pages": "88",
+      "date": "September 22-24, 2023",
+      "place": "Bali (Indonesia)",
+      "links": {
+        "Proceedings": "https://ijcdcg2023.files.wordpress.com/2023/09/book-of-abstracts-v3.pdf",
+        "Slide": "download/230922-IJCDCGGG-2023.pdf",
+        "BibTeX": "bibtex/HKK+23.txt"
+      }
+    }
+  ],
+  "preprint": [
+    {
+      "authors": ["Emilie Cloutier", "Jonas Friemel", "Haruya Imamura", "Yasuaki Kobayashi", "Ramin Kosfeld", "Moira MacNeil", "Toshiki Saitoh", "Takumi Shiota", "Kaiyu Wu"],
+      "title": "Covering Unit Grid Graph Edges with Identical Rectangles is Hard",
+      "journal": "arXiv:2612.24589",
+      "date": "December, 2026",
+      "links": {
+        "Paper": "https://arxiv.org/abs/2612.24589",
+        "BibTeX": "bibtex/CFI+26.txt"
+      }
+    }
+  ],
+  "domestic": [
+    {
+      "authors": ["塩田 拓海", "鎌田 斗南", "上原 隆平"],
+      "presenter": "塩田 拓海",
+      "title": "どの辺展開も重なりを持つ多面体の最小頂点数と最小面数",
+      "conference": "第41回折り紙の科学・数学・教育研究集会",
+      "date": "2026年11月13日-14日",
+      "place": "筑波大学 筑波キャンパス 総合研究棟B棟 110室 (茨城)",
+      "links": {
+        "スライド": "contents/261114-Ununfoldable-JOSME-41/index.html"
+      }
+    },
+    {
+      "authors": ["塩田 拓海", "鎌田 斗南", "Jason S. Ku", "上原 隆平"],
+      "presenter": "塩田 拓海",
+      "title": "任意の高さをもつ正角柱の辺展開図における重なりの完全分類",
+      "conference": "第41回折り紙の科学・数学・教育研究集会",
+      "date": "2026年11月13日-14日",
+      "place": "筑波大学 筑波キャンパス 総合研究棟B棟 110室 (茨城)",
+      "links": {
+        "スライド": "contents/261114-Prism-JOSME-41/index.html"
+      }
+    },
+    {
+      "authors": ["鎌田 斗南", "Jason S. Ku", "塩田 拓海", "上原 隆平"],
+      "presenter": "塩田 拓海",
+      "title": "任意の高さをもつ正角柱の辺展開図における重なりの完全分類",
+      "conference": "第210回アルゴリズム研究発表会",
+      "booktitle": "IPSJ SIG Technical Report",
+      "vol": "2026-AL-210",
+      "no": "8",
+      "pages": "1-8",
+      "date": "2026年11月12日-13日",
+      "place": "松江テルサ 4階 大会議室 (島根)",
+      "links": {
+        "スライド": "contents/261112-AL210/index.html"
+      }
+    },
+    {
+      "authors": ["原田 崇司", "小谷 緑", "斎藤 寿樹", "塩田 拓海", "田口 直哉", "高雄 奏摩"],
+      "presenter": "高雄 奏摩",
+      "title": "有向パス数え上げ問題に対するリダクションアルゴリズム",
+      "conference": "第209回アルゴリズム研究発表会",
+      "booktitle": "IPSJ SIG Technical Report",
+      "vol": "2026-AL-209",
+      "no": "11",
+      "pages": "1-8",
+      "date": "2026年9月3日",
+      "place": "北九州学術研究都市 (福岡)",
+      "links": {
+        "研究報告": "https://ipsj.ixsq.nii.ac.jp/records/2011280"
+      }
+    },
+    {
+      "authors": ["河村 彰星", "小野 廣隆", "塩田 拓海"],
+      "presenter": "塩田 拓海",
+      "title": "竹叢伐採における貪欲戦略の残叢上界",
+      "conference": "第209回アルゴリズム研究発表会",
+      "booktitle": "IPSJ SIG Technical Report",
+      "vol": "2026-AL-209",
+      "no": "9",
+      "pages": "1-8",
+      "date": "2026年9月3日",
+      "place": "北九州学術研究都市 (福岡)",
+      "links": {
+        "研究報告": "https://ipsj.ixsq.nii.ac.jp/records/2011278",
+        "スライド": "download/260903-AL-209-Slide.pdf",
+        "付録": "contents/260903-Bamboo-AL209.html"
+      }
+    },
+    {
+      "authors": ["東川 雄哉", "飯田 晃生", "塩田 拓海"],
+      "presenter": "飯田 晃生",
+      "title": "最小重み平面Lamanグラフを求める逆探索アルゴリズム",
+      "conference": "第209回アルゴリズム研究発表会",
+      "booktitle": "IPSJ SIG Technical Report",
+      "vol": "2026-AL-209",
+      "no": "8",
+      "pages": "1-7",
+      "date": "2026年9月3日",
+      "place": "北九州学術研究都市 (福岡)",
+      "links": {
+        "研究報告": "https://ipsj.ixsq.nii.ac.jp/records/2011277"
+      }
+    },
+    {
+      "authors": ["東川 雄哉", "名村 素良", "塩田 拓海"],
+      "presenter": "名村 素良",
+      "title": "最小重み平面Lamanグラフを求めるXPアルゴリズム",
+      "conference": "第209回アルゴリズム研究発表会",
+      "booktitle": "IPSJ SIG Technical Report",
+      "vol": "2026-AL-209",
+      "no": "7",
+      "pages": "1-7",
+      "date": "2026年9月3日",
+      "place": "北九州学術研究都市 (福岡)",
+      "links": {
+        "研究報告": "https://ipsj.ixsq.nii.ac.jp/records/2011276"
+      }
+    },
+    {
+      "authors": ["Emilie Cloutier", "Jonas Friemel", "今村 遥弥", "小林 靖明", "Ramin Kosfeld", "Moira MacNeil", "斎藤 寿樹", "塩田 拓海", "Kaiyu Wu"],
+      "presenter": "塩田 拓海",
+      "title": "同一サイズの長方形による格子グラフの辺被覆問題の困難性",
+      "conference": "2026年度 夏のLAシンポジウム",
+      "pages": "30:1-12",
+      "date": "2026年7月27日-7月29日",
+      "place": "水戸市民会館 中会議室303・304 (茨城)",
+      "links": {
+        "予稿": "download/260729-LA-2026-Summer-Draught.pdf",
+        "スライド": "download/260729-LA-2026-Summer-Slide.pptx"
+      }
+    },
+    {
+      "authors": ["塩田 拓海", "舩倉 大和"],
+      "presenter": "塩田 拓海",
+      "title": "牛乳パック素材を使った球体容器 \"パックポン\" の改良",
+      "conference": "第40回折り紙の科学・数学・教育研究集会",
+      "date": "2026年5月29日-30日",
+      "place": "東京大学 駒場キャンパス (東京)"
+    },
+    {
+      "authors": ["谷元 信太郎", "小林 祐貴", "塩田 拓海"],
+      "presenter": "谷元 信太郎",
+      "title": "一様ブロック積みにおける周期的複層形態の生成",
+      "conference": "第40回折り紙の科学・数学・教育研究集会",
+      "date": "2026年5月29日-30日",
+      "place": "東京大学 駒場キャンパス (東京)"
+    },
+    {
+      "authors": ["谷元 信太郎", "塩田 拓海", "小林 祐貴"],
+      "presenter": "谷元 信太郎",
+      "title": "一様ブロック積みにおける空間充填ユニットの数え上げと周期的複層形態の生成に関する研究",
+      "conference": "建築情報学生レビュー2026",
+      "date": "2026年3月17日-18日",
+      "place": "京都大学 吉田キャンパス 総合研究9号館 北棟4階 (京都)"
+    },
+    {
+      "authors": ["立花 真龍", "塩田 拓海", "斎藤 寿樹"],
+      "presenter": "塩田 拓海",
+      "title": "経路問題における頂点の不要性判定の計算困難性とアルゴリズム",
+      "conference": "第24回情報科学技術フォーラム（FIT2025）",
+      "pages": "1-8",
+      "date": "2025年9月3日-9月5日",
+      "place": "北海道科学大学（北海道）",
+      "links": {
+        "スライド(pptx)": "download/250903-FIT-2025-Slide.pptx",
+        "スライド(pdf)": "download/250903-FIT-2025-Slide.pdf"
+      }
+    },
+    {
+      "authors": ["塩田 拓海", "Tom van der Zanden"],
+      "presenter": "塩田 拓海",
+      "title": "Classification and Visualization of Polyhedral Graphs via Degree Sequences",
+      "conference": "2025年度 夏のLAシンポジウム",
+      "pages": "1:1-9",
+      "date": "2025年7月23日-7月25日",
+      "place": "アイーナ・いわて県民情報交流センター 会議室803 (岩手)",
+      "links": {
+        "予稿": "download/250723-LA-2025-Summer-Draught.pdf",
+        "スライド": "download/250723-LA-2025-Summer-Slide.pdf"
+      }
+    },
+    {
+      "authors": ["塩田 拓海", "鎌田 斗南", "Jason S. Ku", "上原 隆平"],
+      "presenter": "塩田 拓海",
+      "title": "Edge-Overlap-Freeness in Regular Prisms with a Continuous Parameter",
+      "conference": "第38回折り紙の科学・数学・教育研究集会",
+      "date": "2025年6月28日-29日",
+      "place": "北海道大学 工学部 フロンティア応用科学研究棟　2F セミナー室 (北海道)",
+      "links": {
+        "スライド": "download/250629-JOSME-38-Slide.pdf"
+      }
+    },
+    {
+      "authors": ["能美 雄太", "塩田 拓海", "鎌田 斗南", "上原 隆平"],
+      "presenter": "能美 雄太",
+      "title": "正八面体の展開図分割に関する研究",
+      "conference": "第202回アルゴリズム研究発表会",
+      "booktitle": "IPSJ SIG Technical Report",
+      "vol": "2025-AL-202",
+      "no": "13",
+      "pages": "1-8",
+      "date": "2025年3月18日",
+      "place": "福井工業大学 福井キャンパス 2号館8階 2-801 (福井)",
+      "links": {
+        "研究報告": "https://ipsj.ixsq.nii.ac.jp/records/2001347",
+        "スライド": "download/250318-AL-202-Slide.pdf"
+      }
+    },
+    {
+      "authors": ["能美 雄太", "塩田 拓海", "鎌田 斗南", "上原 隆平"],
+      "presenter": "能美 雄太",
+      "title": "Dissections of a Net of a Regular Octahedron into Nets of Regular Octahedra",
+      "conference": "2024年度 冬のLAシンポジウム",
+      "pages": "27S:1-9",
+      "date": "2025年1月27日-1月29日",
+      "place": "京都大学 数理解析研究所 (京都)",
+      "links": {
+        "予稿": "download/250128-LA-2024-Winter-Preliminary-Draught-Nomi.pdf",
+        "スライド": "download/250128-LA-2024-Winter-Preliminary-Slide-Nomi.pdf"
+      }
+    },
+    {
+      "authors": ["鎌田 斗南", "Jason S. Ku", "塩田 拓海", "上原 隆平"],
+      "presenter": "塩田 拓海",
+      "title": "連続的なパラメータを持つ正角柱の重なりを持たない辺展開図",
+      "conference": "2024年度 冬のLAシンポジウム",
+      "pages": "26S:1-16",
+      "date": "2025年1月27日-1月29日",
+      "place": "京都大学 数理解析研究所 (京都)",
+      "links": {
+        "予稿": "download/250128-LA-2024-Winter-Preliminary-Draught.pdf",
+        "スライド": "download/250128-LA-2024-Winter-Slide.pptx"
+      }
+    },
+    {
+      "authors": ["鎌田 斗南", "能美 雄太", "塩田 拓海", "上原 隆平"],
+      "presenter": "鎌田 斗南",
+      "title": "Dissections of a Net of a Regular Octahedron into Nets of Regular Octahedra",
+      "conference": "第37回折り紙の科学・数学・教育研究集会",
+      "date": "2024年11月30日-12月1日",
+      "place": "九州大学 大橋キャンパス デザインコモン2階 (福岡)",
+      "links": {
+        "スライド": "download/241201-JOSME-37-Slide.pdf"
+      }
+    },
+    {
+      "authors": ["塩田 拓海", "榎本 優大", "五郎部 誠士", "堀山 貴史", "鎌田 斗南", "斎藤 寿樹", "上原 隆平"],
+      "presenter": "塩田 拓海",
+      "title": "凸多面体の重なりを持たない展開図の数え上げ",
+      "conference": "第200回アルゴリズム研究発表会",
+      "booktitle": "IPSJ SIG Technical Report",
+      "vol": "2024-AL-200",
+      "no": "11",
+      "pages": "1-8",
+      "date": "2024年11月26日-27日",
+      "place": "室ガス文化センター (北海道)",
+      "links": {
+        "研究報告": "https://ipsj.ixsq.nii.ac.jp/records/241027",
+        "スライド": "download/241126-AL-200-Slide.pdf"
+      }
+    },
+    {
+      "authors": ["高雄 奏摩", "新竹 優駿", "江藤 宏", "宮野 英次", "斎藤 寿樹", "塩田 拓海"],
+      "presenter": "高雄 奏摩",
+      "title": "変更制約付き最長共通部分列問題に対する多項式時間アルゴリズム",
+      "conference": "2024年度(第32回) 電子情報通信学会 九州支部 学生会講演会",
+      "pages": "A-17:1-2",
+      "date": "2024年9月25日",
+      "place": "鹿児島大学 郡元キャンパス (鹿児島)",
+      "award": "学生会講演奨励賞",
+      "links": {
+        "講演論文": "download/240925-IEICE-Kyushu-2024-Paper.pdf",
+        "スライド": "download/240925-IEICE-Kyushu-2024-Slide.pdf"
+      }
+    },
+    {
+      "authors": ["塩田 拓海", "榎本 優大", "堀山 貴史", "斎藤 寿樹"],
+      "presenter": "塩田 拓海",
+      "title": "整面凸多面体の重なりを持たない辺展開図の数え上げ",
+      "conference": "2023年度 冬のLAシンポジウム",
+      "pages": "33S:1-11",
+      "date": "2024年2月19日-2月21日",
+      "place": "京都大学 北部総合教育研究棟 益川ホール (京都)",
+      "links": {
+        "予稿": "download/240221-LA-2023-Winter-Preliminary-Draught.pdf",
+        "スライド": "download/240221-LA-2023-Winter-Slide.pdf"
+      }
+    },
+    {
+      "authors": ["前田 惠太", "岩崎 巧実", "藤岡 祐太", "塩田 拓海", "斎藤 寿樹"],
+      "presenter": "前田 惠太",
+      "title": "ZDDを用いた分割統治法によるパス数え上げアルゴリズム",
+      "conference": "第196回アルゴリズム研究会",
+      "booktitle": "IPSJ SIG Technical Report",
+      "vol": "2024-AL-196",
+      "no": "2",
+      "pages": "1-8",
+      "date": "2024年1月20日-21日",
+      "place": "東京大学 本郷キャンパス 工学部六号館 2階 63講義室 (東京)",
+      "links": {
+        "研究報告": "https://ipsj.ixsq.nii.ac.jp/records/231865",
+        "スライド": "download/240120-AL-196-Slide.pdf"
+      }
+    },
+    {
+      "authors": ["鎌田 斗南", "塩田 拓海", "上原 隆平"],
+      "presenter": "鎌田 斗南",
+      "title": "Overlap-freeな多面体の完全な分類",
+      "conference": "第35回折り紙の科学・数学・教育研究集会",
+      "date": "2023年11月18日-19日",
+      "place": "東京大学 駒場キャンパス 15号館 104室 (東京)",
+      "links": {
+        "スライド": "contents/coming-soon.txt"
+      }
+    },
+    {
+      "authors": ["鎌田 斗南", "塩田 拓海", "上原 隆平"],
+      "presenter": "鎌田 斗南",
+      "title": "Overlap-freeな多面体の完全な分類",
+      "conference": "第195回アルゴリズム研究会",
+      "booktitle": "IPSJ SIG Technical Report",
+      "vol": "2023-AL-195",
+      "no": "4",
+      "pages": "1-6",
+      "date": "2023年11月16日-17日",
+      "place": "那覇市IT創造館 (沖縄)",
+      "links": {
+        "研究報告": "https://ipsj.ixsq.nii.ac.jp/records/228924",
+        "スライド": "download/231116-AL-195-Slide.pdf"
+      }
+    },
+    {
+      "authors": ["塩田 拓海", "榎本 優大", "堀山 貴史", "斎藤 寿樹"],
+      "presenter": "塩田 拓海",
+      "title": "整面凸多面体の重なりを持たない辺展開図の列挙",
+      "conference": "九州地区における若手OR研究交流会 2023",
+      "date": "2023年10月28日-29日",
+      "place": "FITセミナーハウス (大分)",
+      "links": {
+        "スライド": "download/231029-Wakate-OR-2023.pdf"
+      }
+    },
+    {
+      "authors": ["吉渡 叶", "塩田 拓海", "鎌田 斗南"],
+      "presenter": "吉渡 叶",
+      "title": "オストルのPSPACE困難性",
+      "conference": "2023年度 夏のLAシンポジウム",
+      "pages": "39:1-7",
+      "date": "2023年7月3日-5日",
+      "place": "サン・リフレ函館 (北海道)",
+      "links": {
+        "予稿": "download/230705-LA-2023-Summer-Preliminary-Draught.pdf",
+        "スライド (pptx)": "download/230705-LA-2023-Summer-Slide.pptx",
+        "スライド (pdf)": "download/230705-LA-2023-Summer-Slide.pdf"
+      }
+    },
+    {
+      "authors": ["塩田 拓海", "鎌田 斗南", "上原 隆平"],
+      "presenter": "塩田 拓海",
+      "title": "直方体の格子展開図における重なり",
+      "conference": "第193回アルゴリズム研究会",
+      "booktitle": "IPSJ SIG Technical Report",
+      "vol": "2023-AL-193",
+      "no": "4",
+      "pages": "1-6",
+      "date": "2023年5月10日-11日",
+      "place": "北海道大学 工学部 B2棟 2F アカデミックラウンジ1 (北海道)",
+      "links": {
+        "研究報告": "https://ipsj.ixsq.nii.ac.jp/records/225655",
+        "スライド": "download/230510-AL-193-Slide.pdf"
+      }
+    },
+    {
+      "authors": ["塩田 拓海", "鎌田 斗南", "上原 隆平"],
+      "presenter": "塩田 拓海",
+      "title": "直方体の格子展開図における重なり",
+      "conference": "2022年度 冬のLAシンポジウム",
+      "pages": "9:1-12",
+      "date": "2023年1月30日-2月1日",
+      "place": "京都大学 数理解析研究所 (京都)",
+      "links": {
+        "予稿": "download/230131-LA-2022-Winter-Preliminary-Draught.pdf",
+        "スライド (pptx)": "download/230131-LA-2022-Winter-Slide.pptx",
+        "スライド (pdf)": "download/230131-LA-2022-Winter-Slide.pdf",
+        "付録": "contents/230131-LA-2022-Winter.html"
+      }
+    },
+    {
+      "authors": ["有吉 優聖", "塩田 拓海", "斎藤 寿樹"],
+      "presenter": "有吉 優聖",
+      "title": "タンパク質連接ネットワークの中心性とランダムコイル指標の関係",
+      "conference": "日本オペレーションズ・リサーチ学会九州支部 若手OR交流会 2022",
+      "date": "2022年10月29日",
+      "place": "福岡大学 文系センター棟 15階 第6会議室 (福岡)",
+      "award": "優秀発表賞",
+      "links": {
+        "スライド": "download/221029-Wakate-OR-2022-Ariyoshi.pptx"
+      }
+    },
+    {
+      "authors": ["塩田 拓海", "鎌田 斗南", "上原 隆平"],
+      "presenter": "塩田 拓海",
+      "title": "立方体の格子展開図における重なり",
+      "conference": "日本オペレーションズ・リサーチ学会九州支部 若手OR交流会 2022",
+      "date": "2022年10月29日",
+      "place": "福岡大学 文系センター棟 15階 第6会議室 (福岡)",
+      "links": {
+        "スライド (pptx)": "download/221029-Wakate-OR-2022.pptx",
+        "スライド (pdf)": "download/221029-Wakate-OR-2022.pdf"
+      }
+    },
+    {
+      "authors": ["塩田 拓海", "斎藤 寿樹"],
+      "presenter": "塩田 拓海",
+      "title": "アルキメデスの（反）角柱の重なりを持つ辺展開図",
+      "conference": "2021年度 冬のLAシンポジウム",
+      "pages": "5:1-11",
+      "date": "2022年2月1日-3日",
+      "place": "オンライン",
+      "links": {
+        "予稿": "download/220201-LA-2021-Winter-Preliminary-Draught.pdf",
+        "スライド": "download/220201-LA-2021-Winter-Slide.pdf"
+      }
+    },
+    {
+      "authors": ["塩田 拓海", "斎藤 寿樹"],
+      "presenter": "塩田 拓海",
+      "title": "アルキメデスの角柱の重なりを持つ辺展開図",
+      "conference": "日本オペレーションズ・リサーチ学会九州支部 若手OR交流会 2021",
+      "date": "2021年11月20日",
+      "place": "オンライン",
+      "links": {
+        "スライド": "download/211113-Wakate-OR-2021.pdf"
+      }
+    },
+    {
+      "authors": ["塩田 拓海", "斎藤 寿樹"],
+      "presenter": "塩田 拓海",
+      "title": "回転展開法を用いた自己重複を持つ部分的な辺展開図の数え上げ",
+      "conference": "2021年度（第74回）電気・情報関係学会九州支部連合大会",
+      "date": "2021年9月24日",
+      "place": "オンライン",
+      "links": {
+        "講演論文": "https://doi.org/10.11527/jceeek.2021.0_80",
+        "スライド": "download/211124-JCEEE-2021-Slide.pdf"
+      }
+    },
+    {
+      "authors": ["塩田 拓海", "斎藤 寿樹"],
+      "presenter": "塩田 拓海",
+      "title": "回転展開法を用いた自己重複を持つ部分的な辺展開図の数え上げ",
+      "conference": "2021年度 夏のLAシンポジウム",
+      "pages": "3:1-8",
+      "date": "2021年7月20日-21日",
+      "place": "オンライン",
+      "links": {
+        "予稿": "download/210720-LA-2021-Summer-Preliminary-Draught.pdf",
+        "スライド": "download/210720-LA-2021-Summer-Slide.pdf"
+      }
+    },
+    {
+      "authors": ["塩田 拓海", "斎藤 寿樹"],
+      "presenter": "塩田 拓海",
+      "title": "フロンティア法によるアルキメデスの立体の辺展開図の列挙",
+      "conference": "日本オペレーションズ・リサーチ学会九州支部 若手OR交流会 2020",
+      "date": "2020年11月28日",
+      "place": "博多バスターミナル9F 第10・11ホール (福岡)",
+      "links": {
+        "スライド": "download/201128-Wakate-OR-2020.pdf"
+      }
+    }
+  ],
+  "article": [
+    {
+      "authors": ["塩田 拓海"],
+      "title": "展開図に魅せられて",
+      "booktitle": "LAシンポジウム会誌",
+      "no": "83",
+      "pages": "8-12",
+      "date": "2024年7月16日"
+    }
+  ],
+  "award": [
+    {
+      "recipients": ["Keita Maeda", "Ryuma Noma", "Toshiki Saitoh", "Takumi Shiota", "Shinryu Tachibana", "Naoya Taguchi", "Soma Takao"],
+      "org": "International Competition on Graph Counting Algorithms (ICGCA 2024)",
+      "name": "Ranking by ideas",
+      "date": "December, 2024",
+      "links": {
+        "九州工業大学": "https://www.kyutech.ac.jp/whats-new/topics/entry-11110.html",
+        "ICGCA2024": "https://afsa.jp/icgca2024/results.html"
+      }
+    },
+    {
+      "recipients": {
+        "ja": ["塩田 拓海"],
+        "en": ["Takumi Shiota"]
+      },
+      "org": {
+        "ja": "LAシンポジウム",
+        "en": "LA Symposium"
+      },
+      "name": {
+        "ja": "第13回 LA/EATCS-Japan 学生発表論文賞",
+        "en": "13th LA/EATCS-Japan Student Presentation Award"
+      },
+      "date": {
+        "ja": "2024年2月",
+        "en": "February, 2024"
+      },
+      "links": {
+        "九州工業大学": "https://www.kyutech.ac.jp/whats-new/topics/entry-10489.html",
+        "LA シンポジウム": "https://la-symposium.github.io/2023/winter.html",
+        "EATCS Japan Chapter": "http://www.dais.is.tohoku.ac.jp/eatcs_japan/"
+      }
+    },
+    {
+      "recipients": ["Yusei Ariyoshi", "Tomoya Doi", "Yuta Fujioka", "Takumi Iwasaki", "Keita Maeda", "Toshiki Saitoh", "Takumi Shiota", "Naoya Taguchi"],
+      "org": "International Competition on Graph Counting Algorithms (ICGCA 2023)",
+      "name": "Ranking by the number of solved benchmarks 3rd place",
+      "date": "September, 2023",
+      "links": {
+        "九州工業大学": "https://www.kyutech.ac.jp/whats-new/topics/entry-10122.html",
+        "ICGCA2023": "https://afsa.jp/icgca2023/results.html"
+      }
+    },
+    {
+      "recipients": ["塩田 拓海"],
+      "org": "電子情報通信学会 九州支部",
+      "name": "2022年度 学術奨励賞",
+      "date": "2023年3月",
+      "links": {
+        "電子情報通信学会 九州支部": "https://www.ieice.org/kyushu/gaku2022/"
+      }
+    },
+    {
+      "recipients": ["塩田 拓海"],
+      "org": "日本オペレーションズ・リサーチ学会 九州支部",
+      "name": "若手OR交流会2022 優秀発表賞",
+      "date": "2022年10月",
+      "links": {
+        "九州工業大学": "https://www.iizuka.kyutech.ac.jp/news/topics/2022/1223-82806.html",
+        "OR学会 九州支部": "https://sites.google.com/view/or2022"
+      }
+    },
+    {
+      "recipients": ["塩田 拓海"],
+      "org": "日本オペレーションズ・リサーチ学会 九州支部",
+      "name": "若手OR交流会2021 優秀発表賞",
+      "date": "2021年11月",
+      "links": {
+        "九州工業大学": "https://www.iizuka.kyutech.ac.jp/news/topics/2021/1206-77875.html",
+        "OR学会 九州支部": "https://sites.google.com/view/qor2021"
+      }
+    },
+    {
+      "recipients": ["塩田 拓海"],
+      "org": "2021年度 (第74回) 電気・情報関係学会九州支部連合大会",
+      "name": "連合大会講演奨励賞",
+      "date": "2023年3月",
+      "links": {
+        "九州工業大学": "https://www.iizuka.kyutech.ac.jp/news/topics/2022/0131-78551.html",
+        "電子情報通信学会 九州支部": "https://www.ieice.org/kyushu/jceeeaward2021"
+      }
+    },
+    {
+      "recipients": ["塩田 拓海"],
+      "org": "日本オペレーションズ・リサーチ学会 九州支部",
+      "name": "若手OR交流会2020 最優秀発表賞(学部生の部)",
+      "date": "2020年11月"
+    }
+  ]
+}

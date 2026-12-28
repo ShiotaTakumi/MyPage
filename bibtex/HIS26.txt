@@ -1,0 +1,7 @@
+@inproceedings{HIS26,
+  author        = {Yuya Higashikawa and Kosei Iida and Takumi Shiota},
+  title         = {A Reverse Search Algorithm for Computing Minimum-Weight Plane {L}aman Graphs},
+  booktitle     = {Proceedings of the 38th Canadian Conference on Computational Geometry (CCCG 2026)},
+  pages         = {278--284},
+  year          = {2026}
+}

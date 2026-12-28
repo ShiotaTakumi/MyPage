@@ -1,0 +1,7 @@
+@inproceedings{KKSU27,
+  author        = {Tonan Kamata and Jason S. Ku and Takumi Shiota and Ryuhei Uehara},
+  title         = {A Complete Classification of Overlap in Edge Unfoldings of Regular Prisms with Arbitrary Height},
+  booktitle     = {Proceedings of the 21st International Conference and Workshops on Algorithms and Computation (WALCOM 2027)},
+  year          = {2027},
+  note          = {to appear}
+}

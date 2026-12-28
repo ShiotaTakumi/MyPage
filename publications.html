@@ -28,34 +28,7 @@
     <div class="hero-title">研究業績</div>
   </header>
 
-    <!-- テンプレート -->
-      <!-- 論文誌用 -->
-      <!-- <li>
-        <span class="author"></span>
-        <span class="title"></span>
-        <span class="journal"></span>
-        <span class="booktitle"></span>
-        <span class="vol"></span>
-        <span class="no"></span>
-        <span class="pages"></span>
-        <span class="jdate"></span>
-        <span class="links"></span>
-      </li> -->
-
-      <!-- 会議用 -->
-      <!-- <li>
-        <span class="author"></span>
-        <span class="title"></span>
-        <span class="conference"></span>
-        <span class="booktitle"></span>
-        <span class="vol"></span>
-        <span class="no"></span>
-        <span class="pages"></span>
-        <span class="cdate"></span>
-        <span class="place"></span>
-        <span class="links"></span>
-      </li> -->
-
+  <!-- 業績の一覧は publications.json から publications.py で作る。ここは直接直さない -->
   <main>
     <h2>国際論文誌（査読付き）</h2>
     <ol class="paper-list" reversed>
@@ -104,10 +77,76 @@
         </span>
       </li>
     </ol>
+
     <h2>国際会議（査読付き）
       <span class="note">（&#10059;二重下線が発表者）</span>
     </h2>
     <ol class="paper-list" reversed>
+      <li>
+        <span class="author">Tonan Kamata, Jason S. Ku, <span class="emph"><span class="dul">Takumi Shiota</span></span> and Ryuhei Uehara</span>
+        <span class="title">A Complete Classification of Overlap in Edge Unfoldings of Regular Prisms with Arbitrary Height</span>
+        <span class="conference">The 21st International Conference and Workshops on Algorithms and Computation (WALCOM 2027)</span>
+        <span class="cdate">March 24-26, 2027</span>
+        <span class="place">Taipei (Taiwan), to appear</span>
+        <span class="links">
+          <span class="wrapper">
+            <img src="img/txt.svg" class="icon" alt="link icon">
+            <a href="bibtex/KKSU27.txt" target="_blank" class="text">
+              BibTeX
+            </a>
+          </span>,
+          <span class="wrapper">
+            <img src="img/link.svg" class="icon" alt="link icon">
+            <a href="contents/260921-Prism-Overlap/index.html" target="_blank" class="text">
+              Appendix
+            </a>
+          </span>
+        </span>
+      </li>
+      <li>
+        <span class="author">Yuya Higashikawa, <span class="dul">Kosei Iida</span> and <span class="emph">Takumi Shiota</span></span>
+        <span class="title">A Reverse Search Algorithm for Computing Minimum-Weight Plane Laman Graphs</span>
+        <span class="conference">The 38th Canadian Conference on Computational Geometry (CCCG 2026)</span>
+        <span class="pages">278-284</span>
+        <span class="cdate">August 12-14, 2026</span>
+        <span class="place">Orillia (Canada)</span>
+        <span class="links">
+          <span class="wrapper">
+            <img src="img/link.svg" class="icon" alt="link icon">
+            <a href="https://drive.google.com/file/d/1M9pgpm5fKLCY0QVYJPiVnQM--ReVsrVV/view" target="_blank" class="text">
+              Proceedings
+            </a>
+          </span>,
+          <span class="wrapper">
+            <img src="img/txt.svg" class="icon" alt="link icon">
+            <a href="bibtex/HIS26.txt" target="_blank" class="text">
+              BibTeX
+            </a>
+          </span>
+        </span>
+      </li>
+      <li>
+        <span class="author">Yuya Higashikawa, <span class="dul">Sora Namura</span> and <span class="emph">Takumi Shiota</span></span>
+        <span class="title">An XP Algorithm for Euclidean Minimum-Weight Plane Laman Graphs</span>
+        <span class="conference">The 38th Canadian Conference on Computational Geometry (CCCG 2026)</span>
+        <span class="pages">271-277</span>
+        <span class="cdate">August 12-14, 2026</span>
+        <span class="place">Orillia (Canada)</span>
+        <span class="links">
+          <span class="wrapper">
+            <img src="img/link.svg" class="icon" alt="link icon">
+            <a href="https://drive.google.com/file/d/1M9pgpm5fKLCY0QVYJPiVnQM--ReVsrVV/view" target="_blank" class="text">
+              Proceedings
+            </a>
+          </span>,
+          <span class="wrapper">
+            <img src="img/txt.svg" class="icon" alt="link icon">
+            <a href="bibtex/HNS26.txt" target="_blank" class="text">
+              BibTeX
+            </a>
+          </span>
+        </span>
+      </li>
       <li>
         <span class="author"><span class="emph"><span class="dul">Takumi Shiota</span></span>, Yudai Enomoto, Masashi Gorobe, Takashi Horiyama, Tonan Kamata, Toshiki Saitoh and Ryuhei Uehara</span>
         <span class="title">The Number of Non-overlapping Unfoldings in Convex Polyhedra</span>
@@ -144,6 +183,12 @@
             <img src="img/pptx.svg" class="icon" alt="link icon">
             <a href="download/250814-CCCG-2025-Open-Problem.pptx" target="_blank" class="text">
               Open Problem
+            </a>
+          </span>,
+          <span class="wrapper">
+            <img src="img/link.svg" class="icon" alt="link icon">
+            <a href="contents/250813-CCCG-2025.html" target="_blank" class="text">
+              Appendix
             </a>
           </span>
         </span>
@@ -244,7 +289,51 @@
     <h2>国際会議（スクリーニング）
       <span class="note">（&#10059;二重下線が発表者）</span>
     </h2>
-    <ol class="paper-list", reversed>
+    <ol class="paper-list" reversed>
+      <li>
+        <span class="author">Takashi Horiyama, Tonan Kamata, Toshiki Saitoh, <span class="emph">Takumi Shiota</span>, <span class="dul">Kensuke Suzuki</span> and Ryuhei Uehara</span>
+        <span class="title">Computational Search for Polyomino Dissections</span>
+        <span class="conference">The 28th Japan Conference on Discrete and Computational Geometry, Graphs, and Games (JCDCGGG 2026)</span>
+        <span class="pages">184-185</span>
+        <span class="cdate">September 7-10, 2026</span>
+        <span class="place">Tokyo (Japan)</span>
+        <span class="links">
+          <span class="wrapper">
+            <img src="img/txt.svg" class="icon" alt="link icon">
+            <a href="bibtex/HKS+26.txt" target="_blank" class="text">
+              BibTeX
+            </a>
+          </span>
+        </span>
+      </li>
+      <li>
+        <span class="author">Akitoshi Kawamura, Hirotaka Ono and <span class="emph"><span class="dul">Takumi Shiota</span></span></span>
+        <span class="title">On the Backlog of the Greedy Strategy for Bamboo Garden Trimming</span>
+        <span class="conference">The 28th Japan Conference on Discrete and Computational Geometry, Graphs, and Games (JCDCGGG 2026)</span>
+        <span class="pages">152-153</span>
+        <span class="cdate">September 7-10, 2026</span>
+        <span class="place">Tokyo (Japan)</span>
+        <span class="links">
+          <span class="wrapper">
+            <img src="img/pdf.svg" class="icon" alt="link icon">
+            <a href="download/260909-JCDCGGG-2026-Slide.pdf" target="_blank" class="text">
+              Slide
+            </a>
+          </span>,
+          <span class="wrapper">
+            <img src="img/txt.svg" class="icon" alt="link icon">
+            <a href="bibtex/KOS26.txt" target="_blank" class="text">
+              BibTeX
+            </a>
+          </span>,
+          <span class="wrapper">
+            <img src="img/link.svg" class="icon" alt="link icon">
+            <a href="contents/260909-Bamboo-JCDCGGG2026.html" target="_blank" class="text">
+              Appendix
+            </a>
+          </span>
+        </span>
+      </li>
       <li>
         <span class="author">Yuta Nomi, <span class="emph">Takumi Shiota</span>, <span class="dul">Tonan Kamata</span> and Ryuhei Uehara</span>
         <span class="title">Dissections of a Net of a Regular Octahedron into Nets of Regular Octahedra</span>
@@ -364,12 +453,216 @@
       </li>
     </ol>
 
+    <h2>Preprint</h2>
+    <ol class="paper-list" reversed>
+      <li>
+        <span class="author">Emilie Cloutier, Jonas Friemel, Haruya Imamura, Yasuaki Kobayashi, Ramin Kosfeld, Moira MacNeil, Toshiki Saitoh, <span class="emph">Takumi Shiota</span> and Kaiyu Wu</span>
+        <span class="title">Covering Unit Grid Graph Edges with Identical Rectangles is Hard</span>
+        <span class="journal">arXiv:2612.24589</span>
+        <span class="jdate">December, 2026</span>
+        <span class="links">
+          <span class="wrapper">
+            <img src="img/link.svg" class="icon" alt="link icon">
+            <a href="https://arxiv.org/abs/2612.24589" target="_blank" class="text">
+              Paper
+            </a>
+          </span>,
+          <span class="wrapper">
+            <img src="img/txt.svg" class="icon" alt="link icon">
+            <a href="bibtex/CFI+26.txt" target="_blank" class="text">
+              BibTeX
+            </a>
+          </span>
+        </span>
+      </li>
+    </ol>
+
     <h2>国内研究会等（査読なし）
       <span class="note">（&#10059;二重下線が発表者）</span>
     </h2>
-    <ol class="paper-list", reversed>
+    <ol class="paper-list" reversed>
       <li>
-        <span class="author">立花 真龍, <span class="emph"> <span class="dul">塩田 拓海</span></span>, 斎藤 寿樹</span>
+        <span class="author"><span class="emph"><span class="dul">塩田 拓海</span></span>, 鎌田 斗南, 上原 隆平</span>
+        <span class="title">どの辺展開も重なりを持つ多面体の最小頂点数と最小面数</span>
+        <span class="conference">第41回折り紙の科学・数学・教育研究集会</span>
+        <span class="cdate">2026年11月13日-14日</span>
+        <span class="place">筑波大学 筑波キャンパス 総合研究棟B棟 110室 (茨城)</span>
+        <span class="links">
+          <span class="wrapper">
+            <img src="img/link.svg" class="icon" alt="link icon">
+            <a href="contents/261114-Ununfoldable-JOSME-41/index.html" target="_blank" class="text">
+              スライド
+            </a>
+          </span>
+        </span>
+      </li>
+      <li>
+        <span class="author"><span class="emph"><span class="dul">塩田 拓海</span></span>, 鎌田 斗南, Jason S. Ku, 上原 隆平</span>
+        <span class="title">任意の高さをもつ正角柱の辺展開図における重なりの完全分類</span>
+        <span class="conference">第41回折り紙の科学・数学・教育研究集会</span>
+        <span class="cdate">2026年11月13日-14日</span>
+        <span class="place">筑波大学 筑波キャンパス 総合研究棟B棟 110室 (茨城)</span>
+        <span class="links">
+          <span class="wrapper">
+            <img src="img/link.svg" class="icon" alt="link icon">
+            <a href="contents/261114-Prism-JOSME-41/index.html" target="_blank" class="text">
+              スライド
+            </a>
+          </span>
+        </span>
+      </li>
+      <li>
+        <span class="author">鎌田 斗南, Jason S. Ku, <span class="emph"><span class="dul">塩田 拓海</span></span>, 上原 隆平</span>
+        <span class="title">任意の高さをもつ正角柱の辺展開図における重なりの完全分類</span>
+        <span class="conference">第210回アルゴリズム研究発表会</span>
+        <span class="booktitle">IPSJ SIG Technical Report</span>
+        <span class="vol">2026-AL-210</span>
+        <span class="no">8</span>
+        <span class="pages">1-8</span>
+        <span class="cdate">2026年11月12日-13日</span>
+        <span class="place">松江テルサ 4階 大会議室 (島根)</span>
+        <span class="links">
+          <span class="wrapper">
+            <img src="img/link.svg" class="icon" alt="link icon">
+            <a href="contents/261112-AL210/index.html" target="_blank" class="text">
+              スライド
+            </a>
+          </span>
+        </span>
+      </li>
+      <li>
+        <span class="author">原田 崇司, 小谷 緑, 斎藤 寿樹, <span class="emph">塩田 拓海</span>, 田口 直哉, <span class="dul">高雄 奏摩</span></span>
+        <span class="title">有向パス数え上げ問題に対するリダクションアルゴリズム</span>
+        <span class="conference">第209回アルゴリズム研究発表会</span>
+        <span class="booktitle">IPSJ SIG Technical Report</span>
+        <span class="vol">2026-AL-209</span>
+        <span class="no">11</span>
+        <span class="pages">1-8</span>
+        <span class="cdate">2026年9月3日</span>
+        <span class="place">北九州学術研究都市 (福岡)</span>
+        <span class="links">
+          <span class="wrapper">
+            <img src="img/link.svg" class="icon" alt="link icon">
+            <a href="https://ipsj.ixsq.nii.ac.jp/records/2011280" target="_blank" class="text">
+              研究報告
+            </a>
+          </span>
+        </span>
+      </li>
+      <li>
+        <span class="author">河村 彰星, 小野 廣隆, <span class="emph"><span class="dul">塩田 拓海</span></span></span>
+        <span class="title">竹叢伐採における貪欲戦略の残叢上界</span>
+        <span class="conference">第209回アルゴリズム研究発表会</span>
+        <span class="booktitle">IPSJ SIG Technical Report</span>
+        <span class="vol">2026-AL-209</span>
+        <span class="no">9</span>
+        <span class="pages">1-8</span>
+        <span class="cdate">2026年9月3日</span>
+        <span class="place">北九州学術研究都市 (福岡)</span>
+        <span class="links">
+          <span class="wrapper">
+            <img src="img/link.svg" class="icon" alt="link icon">
+            <a href="https://ipsj.ixsq.nii.ac.jp/records/2011278" target="_blank" class="text">
+              研究報告
+            </a>
+          </span>,
+          <span class="wrapper">
+            <img src="img/pdf.svg" class="icon" alt="link icon">
+            <a href="download/260903-AL-209-Slide.pdf" target="_blank" class="text">
+              スライド
+            </a>
+          </span>,
+          <span class="wrapper">
+            <img src="img/link.svg" class="icon" alt="link icon">
+            <a href="contents/260903-Bamboo-AL209.html" target="_blank" class="text">
+              付録
+            </a>
+          </span>
+        </span>
+      </li>
+      <li>
+        <span class="author">東川 雄哉, <span class="dul">飯田 晃生</span>, <span class="emph">塩田 拓海</span></span>
+        <span class="title">最小重み平面Lamanグラフを求める逆探索アルゴリズム</span>
+        <span class="conference">第209回アルゴリズム研究発表会</span>
+        <span class="booktitle">IPSJ SIG Technical Report</span>
+        <span class="vol">2026-AL-209</span>
+        <span class="no">8</span>
+        <span class="pages">1-7</span>
+        <span class="cdate">2026年9月3日</span>
+        <span class="place">北九州学術研究都市 (福岡)</span>
+        <span class="links">
+          <span class="wrapper">
+            <img src="img/link.svg" class="icon" alt="link icon">
+            <a href="https://ipsj.ixsq.nii.ac.jp/records/2011277" target="_blank" class="text">
+              研究報告
+            </a>
+          </span>
+        </span>
+      </li>
+      <li>
+        <span class="author">東川 雄哉, <span class="dul">名村 素良</span>, <span class="emph">塩田 拓海</span></span>
+        <span class="title">最小重み平面Lamanグラフを求めるXPアルゴリズム</span>
+        <span class="conference">第209回アルゴリズム研究発表会</span>
+        <span class="booktitle">IPSJ SIG Technical Report</span>
+        <span class="vol">2026-AL-209</span>
+        <span class="no">7</span>
+        <span class="pages">1-7</span>
+        <span class="cdate">2026年9月3日</span>
+        <span class="place">北九州学術研究都市 (福岡)</span>
+        <span class="links">
+          <span class="wrapper">
+            <img src="img/link.svg" class="icon" alt="link icon">
+            <a href="https://ipsj.ixsq.nii.ac.jp/records/2011276" target="_blank" class="text">
+              研究報告
+            </a>
+          </span>
+        </span>
+      </li>
+      <li>
+        <span class="author">Emilie Cloutier, Jonas Friemel, 今村 遥弥, 小林 靖明, Ramin Kosfeld, Moira MacNeil, 斎藤 寿樹, <span class="emph"><span class="dul">塩田 拓海</span></span>, Kaiyu Wu</span>
+        <span class="title">同一サイズの長方形による格子グラフの辺被覆問題の困難性</span>
+        <span class="conference">2026年度 夏のLAシンポジウム</span>
+        <span class="pages">30:1-12</span>
+        <span class="cdate">2026年7月27日-7月29日</span>
+        <span class="place">水戸市民会館 中会議室303・304 (茨城)</span>
+        <span class="links">
+          <span class="wrapper">
+            <img src="img/pdf.svg" class="icon" alt="link icon">
+            <a href="download/260729-LA-2026-Summer-Draught.pdf" target="_blank" class="text">
+              予稿
+            </a>
+          </span>,
+          <span class="wrapper">
+            <img src="img/pptx.svg" class="icon" alt="link icon">
+            <a href="download/260729-LA-2026-Summer-Slide.pptx" target="_blank" class="text">
+              スライド
+            </a>
+          </span>
+        </span>
+      </li>
+      <li>
+        <span class="author"><span class="emph"><span class="dul">塩田 拓海</span></span>, 舩倉 大和</span>
+        <span class="title">牛乳パック素材を使った球体容器 "パックポン" の改良</span>
+        <span class="conference">第40回折り紙の科学・数学・教育研究集会</span>
+        <span class="cdate">2026年5月29日-30日</span>
+        <span class="place">東京大学 駒場キャンパス (東京)</span>
+      </li>
+      <li>
+        <span class="author"><span class="dul">谷元 信太郎</span>, 小林 祐貴, <span class="emph">塩田 拓海</span></span>
+        <span class="title">一様ブロック積みにおける周期的複層形態の生成</span>
+        <span class="conference">第40回折り紙の科学・数学・教育研究集会</span>
+        <span class="cdate">2026年5月29日-30日</span>
+        <span class="place">東京大学 駒場キャンパス (東京)</span>
+      </li>
+      <li>
+        <span class="author"><span class="dul">谷元 信太郎</span>, <span class="emph">塩田 拓海</span>, 小林 祐貴</span>
+        <span class="title">一様ブロック積みにおける空間充填ユニットの数え上げと周期的複層形態の生成に関する研究</span>
+        <span class="conference">建築情報学生レビュー2026</span>
+        <span class="cdate">2026年3月17日-18日</span>
+        <span class="place">京都大学 吉田キャンパス 総合研究9号館 北棟4階 (京都)</span>
+      </li>
+      <li>
+        <span class="author">立花 真龍, <span class="emph"><span class="dul">塩田 拓海</span></span>, 斎藤 寿樹</span>
         <span class="title">経路問題における頂点の不要性判定の計算困難性とアルゴリズム</span>
         <span class="conference">第24回情報科学技術フォーラム（FIT2025）</span>
         <span class="pages">1-8</span>
@@ -883,7 +1176,7 @@
     </ol>
 
     <h2>寄稿</h2>
-    <ol class="paper-list">
+    <ol class="paper-list" reversed>
       <li>
         <span class="author"><span class="emph">塩田 拓海</span></span>
         <span class="title">展開図に魅せられて</span>
@@ -930,7 +1223,7 @@
           </span>,
           <span class="wrapper">
             <img src="img/link.svg" class="icon" alt="link icon">
-             <a href="https://la-symposium.github.io/2023/winter.html" target="_blank" class="text">
+            <a href="https://la-symposium.github.io/2023/winter.html" target="_blank" class="text">
               LA シンポジウム
             </a>
           </span>,
@@ -941,7 +1234,6 @@
             </a>
           </span>
         </span>
-
       </li>
       <li>
         <span class="recipient">Yusei Ariyoshi, Tomoya Doi, Yuta Fujioka, Takumi Iwasaki, Keita Maeda, Toshiki Saitoh, <span class="emph">Takumi Shiota</span>, and Naoya Taguchi</span>
@@ -951,7 +1243,7 @@
         <span class="links">
           <span class="wrapper">
             <img src="img/link.svg" class="icon" alt="link icon">
-             <a href="https://www.kyutech.ac.jp/whats-new/topics/entry-10122.html" target="_blank" class="text">
+            <a href="https://www.kyutech.ac.jp/whats-new/topics/entry-10122.html" target="_blank" class="text">
               九州工業大学
             </a>
           </span>,
@@ -1041,10 +1333,9 @@
         <span class="recipient"><span class="emph">塩田 拓海</span></span>
         <span class="org">日本オペレーションズ・リサーチ学会 九州支部</span>
         <span class="name">若手OR交流会2020 最優秀発表賞(学部生の部)</span>
-        <span class="date">2020年11月</spann>
+        <span class="date">2020年11月</span>
       </li>
     </ol>
-
   </main>
 
   <!-- フッター -->

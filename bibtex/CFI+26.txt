@@ -1,0 +1,8 @@
+@misc{CFI+26,
+  author        = {Emilie Cloutier and Jonas Friemel and Haruya Imamura and Yasuaki Kobayashi and Ramin Kosfeld and Moira MacNeil and Toshiki Saitoh and Takumi Shiota and Kaiyu Wu},
+  title         = {Covering Unit Grid Graph Edges with Identical Rectangles is Hard},
+  year          = {2026},
+  eprint        = {2612.24589},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CG}
+}

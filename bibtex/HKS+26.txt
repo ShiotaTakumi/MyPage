@@ -1,0 +1,7 @@
+@inproceedings{HKS+26,
+  author        = {Takashi Horiyama and Tonan Kamata and Toshiki Saitoh and Takumi Shiota and Kensuke Suzuki and Ryuhei Uehara},
+  title         = {Computational Search for Polyomino Dissections},
+  booktitle     = {Proceedings of the 28th Japan Conference on Discrete and Computational Geometry, Graphs, and Games (JCDCGGG 2026)},
+  pages         = {184--185},
+  year          = {2026}
+}

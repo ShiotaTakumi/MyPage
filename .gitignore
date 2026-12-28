@@ -3,6 +3,7 @@
 
 # For VSCode
 *.json
+!publications.json
 
 # Prerequisites
 *.d
