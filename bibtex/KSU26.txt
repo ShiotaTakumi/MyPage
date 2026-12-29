@@ -1,0 +1,8 @@
+@misc{KSU26,
+  author        = {Tonan Kamata and Takumi Shiota and Ryuhei Uehara},
+  title         = {The Smallest Ununfoldable Polyhedra Have Five Vertices and Five Faces},
+  year          = {2026},
+  eprint        = {2612.42907},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CG}
+}

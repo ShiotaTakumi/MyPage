@@ -212,6 +212,16 @@
   ],
   "preprint": [
     {
+      "authors": ["Tonan Kamata", "Takumi Shiota", "Ryuhei Uehara"],
+      "title": "The Smallest Ununfoldable Polyhedra Have Five Vertices and Five Faces",
+      "journal": "arXiv:2612.42907",
+      "date": "December, 2026",
+      "links": {
+        "Paper": "https://arxiv.org/abs/2612.42907",
+        "BibTeX": "bibtex/KSU26.txt"
+      }
+    },
+    {
       "authors": ["Emilie Cloutier", "Jonas Friemel", "Haruya Imamura", "Yasuaki Kobayashi", "Ramin Kosfeld", "Moira MacNeil", "Toshiki Saitoh", "Takumi Shiota", "Kaiyu Wu"],
       "title": "Covering Unit Grid Graph Edges with Identical Rectangles is Hard",
       "journal": "arXiv:2612.24589",
