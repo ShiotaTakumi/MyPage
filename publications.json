@@ -218,6 +218,7 @@
       "date": "December, 2026",
       "links": {
         "Paper": "https://arxiv.org/abs/2612.42907",
+        "Program": "https://github.com/ShiotaTakumi/SmallUnunfoldablePolyhedra",
         "BibTeX": "bibtex/KSU26.txt"
       }
     },
